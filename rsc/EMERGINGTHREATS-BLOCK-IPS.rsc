@@ -46,7 +46,7 @@
 # Source: https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-11-29 09:40:53 UTC+0000
+# Generated : 2026-11-30 10:50:23 UTC+0000
 # Entries   : 1760 raw -> 1627 after CIDR aggregation (saved 133, 7.6%)
 
 /ip firewall address-list remove [find list=EMERGINGTHREATS-BLOCK-IPS-STAGING]
