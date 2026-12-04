@@ -50,9 +50,7 @@ add list=AS45102 address=43.96.104.0/23
 add list=AS45102 address=43.96.107.0/24
 add list=AS45102 address=43.96.109.0/24
 add list=AS45102 address=43.96.110.0/23
-add list=AS45102 address=43.96.112.0/22
-add list=AS45102 address=43.96.116.0/24
-add list=AS45102 address=43.96.118.0/23
+add list=AS45102 address=43.96.112.0/21
 add list=AS45102 address=43.96.120.0/24
 add list=AS45102 address=43.96.122.0/24
 add list=AS45102 address=43.96.124.0/23
