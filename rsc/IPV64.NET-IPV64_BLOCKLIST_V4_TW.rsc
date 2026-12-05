@@ -2,8 +2,8 @@
 # Source: https://ipv64.net/blocklists/countries/ipv64_blocklist_v4_TW.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-04 02:43:15 UTC+0000
-# Entries   : 1155 raw -> 806 after CIDR aggregation (saved 349, 30.2%)
+# Generated : 2026-12-05 09:59:36 UTC+0000
+# Entries   : 1158 raw -> 808 after CIDR aggregation (saved 350, 30.2%)
 
 /ip firewall address-list remove [find list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING]
 /ip firewall address-list add address=1.34.0.0/15 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
@@ -550,6 +550,8 @@
 /ip firewall address-list add address=140.128.0.0/13 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
 /ip firewall address-list add address=140.136.0.0/15 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
 /ip firewall address-list add address=140.138.0.0/16 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
+/ip firewall address-list add address=141.229.132.0/22 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
+/ip firewall address-list add address=141.229.138.0/23 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
 /ip firewall address-list add address=144.79.66.0/23 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
 /ip firewall address-list add address=144.79.236.0/23 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
 /ip firewall address-list add address=146.75.132.156/30 comment="Taiwan IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_TW-STAGING
