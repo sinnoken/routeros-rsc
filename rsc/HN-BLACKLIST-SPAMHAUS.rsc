@@ -1,16 +1,16 @@
 # ---- Upstream notice (retained as required by the source) ----
-# Spamhaus DROP List 2026/12/04 - (c) 2026 The Spamhaus Project SLU
+# Spamhaus DROP List 2026/12/06 - (c) 2026 The Spamhaus Project SLU
 # https://www.spamhaus.org/drop/drop.txt
-# Last-Modified: Fri, 04 Dec 2026 15:15:25 GMT
-# Expires: Fri, 04 Dec 2026 16:26:44 GMT
+# Last-Modified: Sat, 05 Dec 2026 16:49:30 GMT
+# Expires: Sun, 06 Dec 2026 09:56:44 GMT
 # ---- End of upstream notice ----
 #
 # SPAMHAUS-DROP
 # Source: https://www.spamhaus.org/drop/drop.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-05 09:59:35 UTC+0000
-# Entries   : 1757 raw -> 1624 after CIDR aggregation (saved 133, 7.6%)
+# Generated : 2026-12-06 09:42:24 UTC+0000
+# Entries   : 1758 raw -> 1625 after CIDR aggregation (saved 133, 7.6%)
 
 /ip firewall address-list remove [find list=HN-BLACKLIST-SPAMHAUS-STAGING]
 /ip firewall address-list add address=1.10.16.0/20 comment="SPAMHAUS-DROP" list=HN-BLACKLIST-SPAMHAUS-STAGING
@@ -53,6 +53,7 @@
 /ip firewall address-list add address=23.147.156.0/24 comment="SPAMHAUS-DROP" list=HN-BLACKLIST-SPAMHAUS-STAGING
 /ip firewall address-list add address=23.147.164.0/24 comment="SPAMHAUS-DROP" list=HN-BLACKLIST-SPAMHAUS-STAGING
 /ip firewall address-list add address=23.148.144.0/24 comment="SPAMHAUS-DROP" list=HN-BLACKLIST-SPAMHAUS-STAGING
+/ip firewall address-list add address=23.148.146.0/24 comment="SPAMHAUS-DROP" list=HN-BLACKLIST-SPAMHAUS-STAGING
 /ip firewall address-list add address=23.164.152.0/23 comment="SPAMHAUS-DROP" list=HN-BLACKLIST-SPAMHAUS-STAGING
 /ip firewall address-list add address=23.172.112.0/24 comment="SPAMHAUS-DROP" list=HN-BLACKLIST-SPAMHAUS-STAGING
 /ip firewall address-list add address=23.176.184.0/24 comment="SPAMHAUS-DROP" list=HN-BLACKLIST-SPAMHAUS-STAGING
