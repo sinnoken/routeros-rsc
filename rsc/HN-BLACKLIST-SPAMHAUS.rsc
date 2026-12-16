@@ -1,15 +1,15 @@
 # ---- Upstream notice (retained as required by the source) ----
-# Spamhaus DROP List 2026/12/15 - (c) 2026 The Spamhaus Project SLU
+# Spamhaus DROP List 2026/12/16 - (c) 2026 The Spamhaus Project SLU
 # https://www.spamhaus.org/drop/drop.txt
-# Last-Modified: Tue, 15 Dec 2026 19:26:17 GMT
-# Expires: Tue, 15 Dec 2026 21:26:44 GMT
+# Last-Modified: Wed, 16 Dec 2026 12:01:12 GMT
+# Expires: Wed, 16 Dec 2026 13:26:44 GMT
 # ---- End of upstream notice ----
 #
 # SPAMHAUS-DROP
 # Source: https://www.spamhaus.org/drop/drop.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-15 21:00:31 UTC+0000
+# Generated : 2026-12-16 13:01:42 UTC+0000
 # Entries   : 1751 raw -> 1617 after CIDR aggregation (saved 134, 7.7%)
 
 /ip firewall address-list remove [find list=HN-BLACKLIST-SPAMHAUS-STAGING]

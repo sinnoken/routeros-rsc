@@ -2,8 +2,8 @@
 # Source: https://ipv64.net/blocklists/countries/ipv64_blocklist_v4_KR.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-15 21:00:31 UTC+0000
-# Entries   : 2641 raw -> 1209 after CIDR aggregation (saved 1432, 54.2%)
+# Generated : 2026-12-16 13:01:43 UTC+0000
+# Entries   : 2642 raw -> 1210 after CIDR aggregation (saved 1432, 54.2%)
 
 /ip firewall address-list remove [find list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING]
 /ip firewall address-list add address=1.11.0.0/16 comment="South Korea IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING
@@ -860,6 +860,7 @@
 /ip firewall address-list add address=141.223.0.0/16 comment="South Korea IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING
 /ip firewall address-list add address=141.229.86.0/23 comment="South Korea IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING
 /ip firewall address-list add address=141.229.88.0/23 comment="South Korea IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING
+/ip firewall address-list add address=141.229.198.0/23 comment="South Korea IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING
 /ip firewall address-list add address=143.248.0.0/16 comment="South Korea IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING
 /ip firewall address-list add address=144.48.40.0/21 comment="South Korea IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING
 /ip firewall address-list add address=144.48.92.0/22 comment="South Korea IPv4 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING
