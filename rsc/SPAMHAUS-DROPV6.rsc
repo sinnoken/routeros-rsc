@@ -9,7 +9,7 @@
 # Source: https://www.spamhaus.org/drop/dropv6.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-16 13:01:42 UTC+0000
+# Generated : 2026-12-17 07:56:26 UTC+0000
 # Entries   : 90 raw -> 84 after CIDR aggregation (saved 6, 6.7%)
 
 /ipv6 firewall address-list remove [find list=SPAMHAUS-DROPV6-STAGING]
