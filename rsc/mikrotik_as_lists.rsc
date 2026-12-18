@@ -21,7 +21,7 @@ add list=AS45102 address=43.96.0.0/24
 add list=AS45102 address=43.96.3.0/24
 add list=AS45102 address=43.96.4.0/22
 add list=AS45102 address=43.96.8.0/22
-add list=AS45102 address=43.96.12.0/24
+add list=AS45102 address=43.96.12.0/23
 add list=AS45102 address=43.96.18.0/24
 add list=AS45102 address=43.96.20.0/23
 add list=AS45102 address=43.96.23.0/24
@@ -33,8 +33,7 @@ add list=AS45102 address=43.96.42.0/24
 add list=AS45102 address=43.96.44.0/22
 add list=AS45102 address=43.96.48.0/21
 add list=AS45102 address=43.96.59.0/24
-add list=AS45102 address=43.96.60.0/24
-add list=AS45102 address=43.96.62.0/23
+add list=AS45102 address=43.96.60.0/22
 add list=AS45102 address=43.96.64.0/21
 add list=AS45102 address=43.96.72.0/22
 add list=AS45102 address=43.96.78.0/24
@@ -199,6 +198,7 @@ remove [find list=AS45102]
 add list=AS45102 address=2400:3200::/48
 add list=AS45102 address=2400:3200:baba::/48
 add list=AS45102 address=2400:b200:4100::/46
+add list=AS45102 address=2401:8680:4102::/48
 add list=AS45102 address=2401:b180:4100::/48
 add list=AS45102 address=2404:2280:1000::/36
 add list=AS45102 address=2404:2280:2000::/35

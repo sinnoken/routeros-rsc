@@ -1,16 +1,16 @@
 # ---- Upstream notice (retained as required by the source) ----
-# Spamhaus IPv6 DROP List 2026/12/15 - (c) 2026 The Spamhaus Project SLU
+# Spamhaus IPv6 DROP List 2026/12/17 - (c) 2026 The Spamhaus Project SLU
 # https://www.spamhaus.org/drop/dropv6.txt
-# Last-Modified: Fri, 04 Dec 2026 13:23:25 GMT
-# Expires: Tue, 15 Dec 2026 21:26:44 GMT
+# Last-Modified: Thu, 17 Dec 2026 11:01:59 GMT
+# Expires: Thu, 17 Dec 2026 12:26:44 GMT
 # ---- End of upstream notice ----
 #
 # SPAMHAUS-DROP
 # Source: https://www.spamhaus.org/drop/dropv6.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-17 07:56:26 UTC+0000
-# Entries   : 90 raw -> 84 after CIDR aggregation (saved 6, 6.7%)
+# Generated : 2026-12-18 07:34:15 UTC+0000
+# Entries   : 91 raw -> 85 after CIDR aggregation (saved 6, 6.6%)
 
 /ipv6 firewall address-list remove [find list=SPAMHAUS-DROPV6-STAGING]
 /ipv6 firewall address-list add address=2001:678:254::/48 comment="SPAMHAUS-DROP" list=SPAMHAUS-DROPV6-STAGING
@@ -77,6 +77,7 @@
 /ipv6 firewall address-list add address=2a0d:e7c7:ffff::/48 comment="SPAMHAUS-DROP" list=SPAMHAUS-DROPV6-STAGING
 /ipv6 firewall address-list add address=2a0e:b107:1a10::/44 comment="SPAMHAUS-DROP" list=SPAMHAUS-DROPV6-STAGING
 /ipv6 firewall address-list add address=2a0f:1580::/32 comment="SPAMHAUS-DROP" list=SPAMHAUS-DROPV6-STAGING
+/ipv6 firewall address-list add address=2a0f:8a40::/29 comment="SPAMHAUS-DROP" list=SPAMHAUS-DROPV6-STAGING
 /ipv6 firewall address-list add address=2a10:2f01:215::/48 comment="SPAMHAUS-DROP" list=SPAMHAUS-DROPV6-STAGING
 /ipv6 firewall address-list add address=2a10:9700::/29 comment="SPAMHAUS-DROP" list=SPAMHAUS-DROPV6-STAGING
 /ipv6 firewall address-list add address=2a11:2081::/32 comment="SPAMHAUS-DROP" list=SPAMHAUS-DROPV6-STAGING
