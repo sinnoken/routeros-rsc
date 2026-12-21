@@ -2,7 +2,7 @@
 # Source: https://ipv64.net/blocklists/countries/ipv64_blocklist_v6_CN.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-20 07:25:21 UTC+0000
+# Generated : 2026-12-21 08:10:22 UTC+0000
 # Entries   : 2408 raw -> 2380 after CIDR aggregation (saved 28, 1.2%)
 
 /ipv6 firewall address-list remove [find list=IPV64.NET-IPV64_BLOCKLIST_V6_CN-STAGING]
