@@ -2,8 +2,8 @@
 # Source: https://ipv64.net/blocklists/countries/ipv64_blocklist_v6_KR.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-21 08:10:22 UTC+0000
-# Entries   : 303 raw -> 262 after CIDR aggregation (saved 41, 13.5%)
+# Generated : 2026-12-22 08:16:02 UTC+0000
+# Entries   : 304 raw -> 263 after CIDR aggregation (saved 41, 13.5%)
 
 /ipv6 firewall address-list remove [find list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING]
 /ipv6 firewall address-list add address=2001:220::/32 comment="South Korea IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING
@@ -169,6 +169,7 @@
 /ipv6 firewall address-list add address=2606:54c3:0:1863::/64 comment="South Korea IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING
 /ipv6 firewall address-list add address=2606:54c3:0:1886::/64 comment="South Korea IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING
 /ipv6 firewall address-list add address=2606:54c3:0:1923::/64 comment="South Korea IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING
+/ipv6 firewall address-list add address=2607:eb40::/32 comment="South Korea IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING
 /ipv6 firewall address-list add address=2a02:26f7:c3c0::/53 comment="South Korea IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING
 /ipv6 firewall address-list add address=2a02:26f7:c3c0:800::/56 comment="South Korea IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING
 /ipv6 firewall address-list add address=2a02:26f7:c3c0:4000::/64 comment="South Korea IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_KR-STAGING

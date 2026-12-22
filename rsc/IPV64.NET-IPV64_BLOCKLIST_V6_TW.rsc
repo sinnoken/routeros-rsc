@@ -2,8 +2,8 @@
 # Source: https://ipv64.net/blocklists/countries/ipv64_blocklist_v6_TW.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-21 08:10:22 UTC+0000
-# Entries   : 377 raw -> 371 after CIDR aggregation (saved 6, 1.6%)
+# Generated : 2026-12-22 08:16:02 UTC+0000
+# Entries   : 376 raw -> 370 after CIDR aggregation (saved 6, 1.6%)
 
 /ipv6 firewall address-list remove [find list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING]
 /ipv6 firewall address-list add address=2001:288::/32 comment="Taiwan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING
@@ -172,7 +172,6 @@
 /ipv6 firewall address-list add address=2402:4d20::/32 comment="Taiwan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING
 /ipv6 firewall address-list add address=2402:4de0::/32 comment="Taiwan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING
 /ipv6 firewall address-list add address=2402:4f20::/32 comment="Taiwan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING
-/ipv6 firewall address-list add address=2402:55a0::/32 comment="Taiwan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING
 /ipv6 firewall address-list add address=2402:5ca0::/32 comment="Taiwan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING
 /ipv6 firewall address-list add address=2402:5da0::/32 comment="Taiwan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING
 /ipv6 firewall address-list add address=2402:6420::/32 comment="Taiwan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_TW-STAGING

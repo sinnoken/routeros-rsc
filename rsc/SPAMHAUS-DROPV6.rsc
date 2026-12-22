@@ -2,14 +2,14 @@
 # Spamhaus IPv6 DROP List 2026/12/21 - (c) 2026 The Spamhaus Project SLU
 # https://www.spamhaus.org/drop/dropv6.txt
 # Last-Modified: Thu, 17 Dec 2026 11:01:59 GMT
-# Expires: Mon, 21 Dec 2026 08:26:44 GMT
+# Expires: Mon, 21 Dec 2026 15:26:44 GMT
 # ---- End of upstream notice ----
 #
 # SPAMHAUS-DROP
 # Source: https://www.spamhaus.org/drop/dropv6.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-21 08:10:22 UTC+0000
+# Generated : 2026-12-22 08:16:02 UTC+0000
 # Entries   : 91 raw -> 85 after CIDR aggregation (saved 6, 6.6%)
 
 /ipv6 firewall address-list remove [find list=SPAMHAUS-DROPV6-STAGING]
