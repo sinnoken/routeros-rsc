@@ -2,7 +2,7 @@
 # Source: https://ipv64.net/blocklists/countries/ipv64_blocklist_v4_KR.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-25 08:23:34 UTC+0000
+# Generated : 2026-12-26 07:59:23 UTC+0000
 # Entries   : 2644 raw -> 1212 after CIDR aggregation (saved 1432, 54.2%)
 
 /ip firewall address-list remove [find list=IPV64.NET-IPV64_BLOCKLIST_V4_KR-STAGING]
