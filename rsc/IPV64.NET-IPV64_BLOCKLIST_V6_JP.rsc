@@ -2,8 +2,8 @@
 # Source: https://ipv64.net/blocklists/countries/ipv64_blocklist_v6_JP.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2026-12-28 09:05:39 UTC+0000
-# Entries   : 1291 raw -> 1172 after CIDR aggregation (saved 119, 9.2%)
+# Generated : 2026-12-29 08:58:07 UTC+0000
+# Entries   : 1290 raw -> 1171 after CIDR aggregation (saved 119, 9.2%)
 
 /ipv6 firewall address-list remove [find list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING]
 /ipv6 firewall address-list add address=2001:200::/32 comment="Japan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING
@@ -656,7 +656,6 @@
 /ipv6 firewall address-list add address=240f::/23 comment="Japan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING
 /ipv6 firewall address-list add address=2602:f29d::/40 comment="Japan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING
 /ipv6 firewall address-list add address=2602:f614::/40 comment="Japan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING
-/ipv6 firewall address-list add address=2602:f688::/32 comment="Japan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING
 /ipv6 firewall address-list add address=2602:f75d::/36 comment="Japan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING
 /ipv6 firewall address-list add address=2602:f780::/36 comment="Japan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING
 /ipv6 firewall address-list add address=2602:f796::/40 comment="Japan IPv6 blocklist" list=IPV64.NET-IPV64_BLOCKLIST_V6_JP-STAGING
