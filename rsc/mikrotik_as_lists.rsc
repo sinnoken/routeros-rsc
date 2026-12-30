@@ -138,6 +138,7 @@ add list=AS45102 address=47.252.0.0/15
 add list=AS45102 address=47.254.0.0/16
 add list=AS45102 address=59.82.136.0/23
 add list=AS45102 address=62.182.190.0/23
+add list=AS45102 address=72.254.128.0/19
 add list=AS45102 address=103.81.186.0/23
 add list=AS45102 address=103.135.210.0/23
 add list=AS45102 address=110.76.21.0/24
