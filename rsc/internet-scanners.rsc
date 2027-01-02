@@ -1,7 +1,7 @@
 # ===================================================================
 # Mikrotik RouterOS v7 firewall address-list import file
 # Source : https://github.com/OpenFilters/internet-scanners
-# Generated: 2027-01-01 10:46:36 UTC
+# Generated: 2027-01-02 09:58:26 UTC
 # List name : internet-scanners
 # Entries  : IPv4=24580  IPv6=5434
 # 註: 已使用 --collapse 合併相鄰/重疊/被包含的網段
