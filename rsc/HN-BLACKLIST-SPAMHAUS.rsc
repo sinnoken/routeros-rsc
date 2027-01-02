@@ -9,7 +9,7 @@
 # Source: https://www.spamhaus.org/drop/drop.txt
 # Converted for RouterOS by sinnoken/routeros-rsc
 # WARNING: Auto-generated. Do not edit manually.
-# Generated : 2027-01-01 09:04:29 UTC+0000
+# Generated : 2027-01-02 08:41:36 UTC+0000
 # Entries   : 1766 raw -> 1631 after CIDR aggregation (saved 135, 7.6%)
 
 /ip firewall address-list remove [find list=HN-BLACKLIST-SPAMHAUS-STAGING]
